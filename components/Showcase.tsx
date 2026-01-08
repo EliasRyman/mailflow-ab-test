@@ -40,13 +40,13 @@ export const Showcase: React.FC = () => {
 
       {/* Modal Popup */}
       {isPopupOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" onClick={() => setIsPopupOpen(false)}>
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" onClick={() => setIsPopupOpen(false)}>
           <div className="bg-[#0A0A0A] border border-white/10 rounded-3xl p-8 max-w-4xl w-full max-h-[90vh] overflow-y-auto relative" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setIsPopupOpen(false)}
-              className="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors"
+              className="fixed top-6 right-6 p-3 bg-black/80 hover:bg-black rounded-full text-white transition-all z-[110] border border-white/10 shadow-lg"
             >
-              <X size={24} />
+              <X size={28} />
             </button>
             <div className="text-center">
               <h3 className="text-2xl md:text-3xl font-bold font-sans mb-4 text-white">Welcome Flow Exempel</h3>

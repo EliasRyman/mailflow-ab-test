@@ -43,24 +43,7 @@ export const ScaleProfitably: React.FC = () => {
                 </div>
             </div>
 
-            {/* Stats Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
-                {stats.map((stat, index) => (
-                    <div key={index} className="group relative flex flex-col items-center justify-center py-6 px-6 rounded-2xl border bg-[#0E0E0E] border-brand-gold/40 shadow-[0_0_20px_-10px_rgba(212,175,55,0.2)] transition-all duration-500 hover:-translate-y-1">
-
-                        {/* Hover Glow */}
-                        <div className="absolute inset-0 bg-brand-gold/[0.05] opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl" />
-
-                        <div className="relative z-10 flex flex-col items-center text-center">
-                            <div className="mb-3 text-brand-gold group-hover:scale-110 transition-transform duration-500">
-                                {React.cloneElement(stat.icon as React.ReactElement, { size: 24 })}
-                            </div>
-                            <h3 className="text-xl md:text-2xl font-bold font-sans text-white mb-1 tracking-tight">{stat.value}</h3>
-                            <p className="text-gray-400 text-xs uppercase tracking-wider font-semibold group-hover:text-white transition-colors">{stat.label}</p>
-                        </div>
-                    </div>
-                ))}
-            </div>
+            {/* Stats removed as per request */}
         </SectionWrapper>
     );
 };
