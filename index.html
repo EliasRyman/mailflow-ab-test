@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mailflow Sweden | E-postmarknadsföring för E-handel</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#000000',
+              gold: '#FFDC2C',
+              goldMuted: '#E1D289',
+            }
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'shimmer': 'shimmer 2.5s infinite linear',
+            'marquee': 'marquee 40s linear infinite',
+            'grid-flow': 'grid-move 20s linear infinite',
+            'pulse-slow': 'pulse-slow 8s ease-in-out infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'sweep': 'sweep 25s ease-in-out infinite',
+            'sweep-vertical': 'sweep-v 12s ease-in-out infinite',
+            'spin-slow': 'spin 8s linear infinite',
+            'rotate-3d': 'rotate3d 10s ease-in-out infinite',
+            'border-beam': 'border-beam 8s linear infinite',
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(100%)' },
+            },
+            marquee: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-33.333333%)' },
+            },
+            'grid-move': {
+              '0%': { backgroundPosition: '0 0' },
+              '100%': { backgroundPosition: '40px 40px' },
+            },
+            'pulse-slow': {
+              '0%, 100%': { opacity: '0.3', transform: 'scale(1)' },
+              '50%': { opacity: '0.6', transform: 'scale(1.1)' },
+            },
+            'float': {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            'sweep': {
+              '0%': { maskPosition: '-120% -120%', WebkitMaskPosition: '-120% -120%' },
+              '100%': { maskPosition: '120% 120%', WebkitMaskPosition: '120% 120%' },
+            },
+            'sweep-v': {
+              '0%': { maskPosition: '0 -150%', WebkitMaskPosition: '0 -150%' },
+              '100%': { maskPosition: '0 150%', WebkitMaskPosition: '0 150%' },
+            },
+            'rotate3d': {
+              '0%, 100%': { transform: 'perspective(1000px) rotateY(-5deg) rotateX(2deg)' },
+              '50%': { transform: 'perspective(1000px) rotateY(5deg) rotateX(-2deg)' },
+            },
+            'border-beam': {
+              '100%': { strokeDashoffset: '0' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #000000;
+      color: #F0F0F0;
+    }
+
+    /* Custom scrollbar for webkit */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #111;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E1D289;
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "framer-motion": "https://esm.sh/framer-motion@11.0.3?deps=react@19.2.3",
+    "lottie-react": "https://esm.sh/lottie-react@2.4.0?deps=react@19.2.3"
+  }
+}
+</script>
+
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
