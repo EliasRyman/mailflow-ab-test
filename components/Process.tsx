@@ -52,7 +52,7 @@ export const Process: React.FC = () => {
     <SectionWrapper id="process" className="bg-white/[0.02]" withGlow>
       <div className="text-center mb-20">
         <h2 className="text-3xl md:text-5xl font-bold font-sans mb-6">
-          Processen: <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-gold to-[#F0C000]">Vägen till ökad försäljning</span>
+          <span className="text-white">Processen</span>
         </h2>
       </div>
 

@@ -1,10 +1,8 @@
 import React from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { Results } from './components/Results';
 import { LogoMarquee } from './components/LogoMarquee';
 import { Problem } from './components/Problem';
-import { Specialist } from './components/Specialist';
 import { Showcase } from './components/Showcase';
 
 import { About } from './components/About';
@@ -14,6 +12,9 @@ import { Calendly } from './components/Calendly';
 import { FAQ } from './components/FAQ';
 import { Footer } from './components/Footer';
 
+import { ScaleProfitably } from './components/ScaleProfitably';
+import { ClientCases } from './components/ClientCases';
+
 function App() {
   return (
     <main className="bg-black min-h-screen text-white font-body selection:bg-brand-gold selection:text-black overflow-x-hidden">
@@ -21,14 +22,16 @@ function App() {
 
       <Hero />
 
-      <LogoMarquee />
+
+      <ScaleProfitably />
+
+      <ClientCases />
 
       <div className="space-y-12 md:space-y-24">
         <Problem />
-        <Specialist />
       </div>
 
-      <Results />
+      <LogoMarquee />
 
       <Showcase />
 
@@ -36,8 +39,8 @@ function App() {
       <About />
 
       <div className="space-y-0">
-        <AuditForm />
         <Calendly />
+        <AuditForm />
       </div>
 
       <FAQ />

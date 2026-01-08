@@ -135,7 +135,7 @@ export const FAQ: React.FC = () => {
               )}
 
               <button
-                className="relative w-full flex items-center justify-between p-6 md:p-8 text-left group z-10"
+                className="relative w-full flex items-center justify-between p-4 md:p-6 text-left group z-10"
                 onClick={() => setOpenIndex(isSelected ? null : index)}
               >
                 <span className={`text-lg md:text-xl font-semibold font-sans tracking-tight transition-all duration-300 
@@ -153,7 +153,7 @@ export const FAQ: React.FC = () => {
               >
                 <div className="overflow-hidden">
                   <div className="px-6 md:px-8 pb-8 pt-2 relative z-10">
-                    <div className="h-[1px] w-12 bg-brand-gold/30 mb-6"></div>
+                    <div className="h-[1px] w-full bg-brand-gold/30 mb-6"></div>
                     <p className="text-[#F0F0F0] text-base md:text-lg leading-relaxed max-w-2xl">
                       {faq.answer}
                     </p>

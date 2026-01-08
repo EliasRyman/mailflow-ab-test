@@ -33,8 +33,7 @@ export const About: React.FC = () => {
                 <div className="order-1 md:order-2 md:pr-8 flex flex-col justify-between py-2 h-full">
                     <div>
                         <h2 className="text-3xl md:text-5xl font-bold font-sans mb-6 leading-tight">
-                            En förlängning av <br />
-                            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-gold to-[#F0C000]">ert interna team</span>.
+                            <span className="text-white">OM OSS</span>
                         </h2>
 
                         <div className="space-y-5 text-[#F0F0F0] text-base md:text-lg leading-relaxed mb-8">

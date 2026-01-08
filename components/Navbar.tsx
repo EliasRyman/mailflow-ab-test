@@ -16,8 +16,11 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
+    { name: 'Kundcase', href: '#kundcase' },
+    { name: 'Pop-ups', href: '#popups' },
+    { name: 'Emails', href: '#emails' },
     { name: 'Processen', href: '#process' },
-    { name: 'Om mig', href: '#om-mig' },
+    { name: 'Om oss', href: '#om-mig' },
     { name: 'FAQ', href: '#faq' },
   ];
 

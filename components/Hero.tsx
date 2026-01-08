@@ -31,7 +31,6 @@ export const Hero: React.FC = () => {
         </h1>
 
         <p className="text-lg md:text-xl text-[#F0F0F0] font-body leading-relaxed max-w-2xl mb-10">
-          Jag hjälper seriösa ehandlare som omsätter minst 400k i månaden bygga och optimera system som förvandlar besökare till lojala kunder så att du kan fokusera på att skala verksamheten.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">

@@ -28,14 +28,14 @@ export const AuditForm: React.FC = () => {
               Låt mig hitta era <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-gold to-[#F0C000]">dolda intäkter</span>
             </h2>
             <p className="text-gray-400 text-lg mb-8">
-              Jag går personligen igenom ditt konto och letar efter läckor i dina nuvarande flöden. Det kostar inget och ger dig konkreta svar.
+              Jag går personligen igenom ditt konto för att hitta läckor i dina nuvarande flöden. Helt kostnadsfritt med konkreta åtgärder.
             </p>
 
             <ul className="space-y-4 mb-8">
               {[
-                "Teknisk granskning: Ser dina mail till att de hamnar i inkorgen?",
-                "Konverteringsanalys: Var tappar du kunder i köpprocessen?",
-                "Tillväxtplan: Tre konkreta åtgärder för att öka din omsättning direkt."
+                "Teknisk granskning: Hamnar dina mail i inkorgen?",
+                "Konverteringsanalys: Var tappar du kunder?",
+                "Tillväxtplan: Tre konkreta åtgärder för ökad omsättning."
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-gray-300">
                   <CheckCircle className="text-brand-gold mt-1 shrink-0" size={20} />
